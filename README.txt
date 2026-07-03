@@ -1,44 +1,44 @@
 ========================================================================
-BAKALÁRSKA PRÁCA - ZDROJOVÝ KÓD A EXPERIMENTY
+BACHELOR THESIS - SOURCE CODE AND EXPERIMENTS
 ========================================================================
 ------------------------------------------------------------------------
-1. ŠTRUKTÚRA PRIEČINKA
+1. FOLDER STRUCTURE
 ------------------------------------------------------------------------
 .
-├── maincode.py               # Hlavný riadiaci skript 
-├── tricky_data.csv           # Vstupný dataset použitý pre experimenty
-├── README.txt                # Tento dokument s inštrukciami
-├── 3b.txt                    # Log súbor z experimentu č. 1
-├── 7b.txt                    # Log súbor z experimentu č. 2
-├── 14b.txt                   # Log súbor z experimentu č. 3
-└── 32b.txt                   # Log súbor z experimentu č. 4
+├── maincode.py               # Main control script
+├── tricky_data.csv           # Input dataset used for the experiments
+├── README.txt                # This document with instructions
+├── 3b.txt                    # Log file from experiment no. 1
+├── 7b.txt                    # Log file from experiment no. 2
+├── 14b.txt                   # Log file from experiment no. 3
+└── 32b.txt                   # Log file from experiment no. 4
 
 ------------------------------------------------------------------------
-2. POŽIADAVKY NA SYSTÉM
+2. SYSTEM REQUIREMENTS
 ------------------------------------------------------------------------
-UPOZORNENIE: Spustenie kódu vyžaduje výkonný počítač, pretože skript 
-využíva lokálny LLM model (Ollama) a náročné výpočty.
+WARNING: Running this code requires a powerful computer, as the script
+utilizes a local LLM model (Ollama) and intensive computations.
 
-- RAM: minimálne 16 GB 
-- GPU: Vyhradená grafická karta (od 2+ GB)
+- RAM: Minimum 16 GB
+- GPU: Dedicated graphics card (2+ GB or more)
 
 ------------------------------------------------------------------------
-3. INŠTALÁCIA A SPUSTENIE
+3. INSTALLATION AND EXECUTION
 ------------------------------------------------------------------------
-Pre úspešné spustenie kódu je potrebné:
+To successfully run the code, the following is required:
 
-A) Inštalácia nástroja Ollama a LLM modelu:
-   1. Stiahnite si Ollama z adresy https://ollama.com/
-   2. V termináli stiahnite potrebný model príkazom:
-      ollama run qwen2.5-coder:32b
+A) Installation of Ollama and the LLM model:
+   Download Ollama from https://ollama.com/
+   In your terminal, download the required model using the command:
+   ollama run qwen2.5-coder:32b
 
-B) Inštalácia Python knižníc:
-   V termináli spustite nasledujúci príkaz:
+B) Installation of Python libraries:
+   Run the following command in your terminal:
    pip install xgboost pandas pydantic crewai lightgbm imblearn litellm catboost openpyxl
 
 ------------------------------------------------------------------------
-4. POZNÁMKA K EXPERIMENTOM (LOGOM)
+4. NOTE ON EXPERIMENTS (LOGS)
 ------------------------------------------------------------------------
-Priložené súbory (3b.txt, 7b.txt, 14b.txt, 32b.txt) obsahujú záznamy 
-zo štyroch rôznych spustení optimalizačného cyklu. 
+The attached files (3b.txt, 7b.txt, 14b.txt, 32b.txt) contain records
+from four different runs of the optimization cycle.zo štyroch rôznych spustení optimalizačného cyklu. 
 
